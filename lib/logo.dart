@@ -7,7 +7,7 @@ class LogoSVG extends StatelessWidget {
     @override
     Widget build(BuildContext context){
       return SvgPicture.asset(
-        'logo.svg',
+        "logo.svg",
         height: 80,
         width: 160,
         colorFilter: ColorFilter.mode(
